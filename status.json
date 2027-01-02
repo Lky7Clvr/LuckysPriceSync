@@ -1,0 +1,25 @@
+{
+  "generatedAt": 1798888800,
+  "regions": {
+    "us": {
+      "PvP-Alliance": 7494,
+      "PvP-Horde": 7420,
+      "Normal-Alliance": 7494,
+      "Normal-Horde": 7420,
+      "RP-Alliance": 7494,
+      "RP-Horde": 7420,
+      "RPPvP-Alliance": 7494,
+      "RPPvP-Horde": 7420
+    },
+    "eu": {
+      "PvP-Alliance": 7618,
+      "PvP-Horde": 7529,
+      "Normal-Alliance": 7618,
+      "Normal-Horde": 7529,
+      "RP-Alliance": 7618,
+      "RP-Horde": 7529,
+      "RPPvP-Alliance": 7618,
+      "RPPvP-Horde": 7529
+    }
+  }
+}
